@@ -2,7 +2,39 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/play/echoes",
+      "destination": "https://echoes-of-the-last-light-git-f-f48c57-yaseens-projects-1765104f.vercel.app/play/echoes/"
+    },
+    {
+      "source": "/play/echoes/:path*",
+      "destination": "https://echoes-of-the-last-light-git-f-f48c57-yaseens-projects-1765104f.vercel.app/play/echoes/:path*"
+    },
+    {
+      "source": "/play/blackthorn",
+      "destination": "https://shadows-over-blackthorn-ma-git-9262dd-yaseens-projects-1765104f.vercel.app/play/blackthorn/"
+    },
+    {
+      "source": "/play/blackthorn/:path*",
+      "destination": "https://shadows-over-blackthorn-ma-git-9262dd-yaseens-projects-1765104f.vercel.app/play/blackthorn/:path*"
+    },
+    {
+      "source": "/play/path",
+      "destination": "https://the-path-you-choose-9vohfndzv-yaseens-projects-1765104f.vercel.app/play/path"
+    },
+    {
+      "source": "/play/path/:path*",
+      "destination": "https://the-path-you-choose-9vohfndzv-yaseens-projects-1765104f.vercel.app/play/path/:path*"
+    },
+    {
+      "source": "/games",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/studio",
       "destination": "/index.html"
     }
   ]
