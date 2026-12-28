@@ -1,4 +1,4 @@
-const CACHE_NAME = 'athariq-shell-v1';
+const CACHE_NAME = 'athariq-shell-v2';
 const SHELL_ASSETS = [
   '/',
   '/manifest.webmanifest',
@@ -6,6 +6,8 @@ const SHELL_ASSETS = [
   '/athariq-logo-vector.webp',
   '/nuriya-logo.webp',
   '/blackthorn-card.webp',
+  '/echoes-hub-card.webp',
+  '/path-card.webp',
   '/athariq_android-chrome-192x192.png',
   '/athariq_android-chrome-512x512.png',
 ];

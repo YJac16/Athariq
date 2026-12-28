@@ -6,6 +6,8 @@ const map = [
   ['assets-b64/athariq-logo-vector.webp.b64', 'public/athariq-logo-vector.webp'],
   ['assets-b64/nuriya-logo.webp.b64', 'public/nuriya-logo.webp'],
   ['assets-b64/blackthorn-card.webp.b64', 'public/blackthorn-card.webp'],
+  ['assets-b64/echoes-hub-card.webp.b64', 'public/echoes-hub-card.webp'],
+  ['assets-b64/path-card.webp.b64', 'public/path-card.webp'],
 ];
 
 for (const [src, dst] of map) {

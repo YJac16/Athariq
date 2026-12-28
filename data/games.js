@@ -8,7 +8,7 @@ export const GAMES = [
     genre: 'story',
     genreLabel: 'Story',
     title: 'Echoes of the Last Light',
-    titleImage: '/Echoes of the Last Light Title.jpg',
+    titleImage: '/echoes-hub-card.webp',
     imageAlt: 'Echoes of the Last Light cover artwork',
     assetSlot: 'echoes-hub-card',
     description:
@@ -37,15 +37,14 @@ export const GAMES = [
     genre: 'islamic',
     genreLabel: 'Islamic',
     title: 'The Path You Choose',
-    titleImage: null,
-    imageAlt: 'The Path You Choose cover artwork slot',
+    titleImage: '/path-card.webp',
+    imageAlt: 'The Path You Choose cover artwork',
     assetSlot: 'path-hub-card',
     description:
       'Learn Islam through choices, reflection, and discovery — a calm, respectful journey for new Muslims, lifelong learners, and curious explorers.',
     status: 'Available Now',
     playUrl: '/play/path/',
     saveKey: 'the-path-you-choose-state',
-    placeholder: true,
   },
 ];
 
