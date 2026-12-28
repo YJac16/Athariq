@@ -3,27 +3,27 @@
   "rewrites": [
     {
       "source": "/play/echoes",
-      "destination": "https://echoes-of-the-last-light-git-f-f48c57-yaseens-projects-1765104f.vercel.app/play/echoes/"
+      "destination": "https://echoes-of-the-last-light.vercel.app/play/echoes/"
     },
     {
       "source": "/play/echoes/:path*",
-      "destination": "https://echoes-of-the-last-light-git-f-f48c57-yaseens-projects-1765104f.vercel.app/play/echoes/:path*"
+      "destination": "https://echoes-of-the-last-light.vercel.app/play/echoes/:path*"
     },
     {
       "source": "/play/blackthorn",
-      "destination": "https://shadows-over-blackthorn-ma-git-9262dd-yaseens-projects-1765104f.vercel.app/play/blackthorn/"
+      "destination": "https://shadows-over-blackthorn-manor.vercel.app/play/blackthorn/"
     },
     {
       "source": "/play/blackthorn/:path*",
-      "destination": "https://shadows-over-blackthorn-ma-git-9262dd-yaseens-projects-1765104f.vercel.app/play/blackthorn/:path*"
+      "destination": "https://shadows-over-blackthorn-manor.vercel.app/play/blackthorn/:path*"
     },
     {
       "source": "/play/path",
-      "destination": "https://the-path-you-choose-9vohfndzv-yaseens-projects-1765104f.vercel.app/play/path"
+      "destination": "https://the-path-you-choose.vercel.app/play/path"
     },
     {
       "source": "/play/path/:path*",
-      "destination": "https://the-path-you-choose-9vohfndzv-yaseens-projects-1765104f.vercel.app/play/path/:path*"
+      "destination": "https://the-path-you-choose.vercel.app/play/path/:path*"
     },
     {
       "source": "/games",
