@@ -6,6 +6,10 @@
       "destination": "https://echoes-of-the-last-light.vercel.app/play/echoes/"
     },
     {
+      "source": "/play/echoes/",
+      "destination": "https://echoes-of-the-last-light.vercel.app/play/echoes/"
+    },
+    {
       "source": "/play/echoes/:path*",
       "destination": "https://echoes-of-the-last-light.vercel.app/play/echoes/:path*"
     },
@@ -14,11 +18,19 @@
       "destination": "https://shadows-over-blackthorn-manor.vercel.app/play/blackthorn/"
     },
     {
+      "source": "/play/blackthorn/",
+      "destination": "https://shadows-over-blackthorn-manor.vercel.app/play/blackthorn/"
+    },
+    {
       "source": "/play/blackthorn/:path*",
       "destination": "https://shadows-over-blackthorn-manor.vercel.app/play/blackthorn/:path*"
     },
     {
       "source": "/play/path",
+      "destination": "https://the-path-you-choose.vercel.app/play/path"
+    },
+    {
+      "source": "/play/path/",
       "destination": "https://the-path-you-choose.vercel.app/play/path"
     },
     {
