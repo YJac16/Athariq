@@ -1,5 +1,5 @@
 /**
- * Main Router - Handles navigation and page rendering
+ * Main Router, PWA Registration & Accessible Mobile Menu
  */
 
 import { renderHome } from './pages/home.js';
@@ -11,6 +11,7 @@ import { renderNotFound } from './pages/not-found.js';
 const app = document.getElementById('app');
 const navToggle = document.querySelector('.nav-toggle');
 const navMenu = document.getElementById('nav-menu');
+const mobileMq = window.matchMedia('(max-width: 768px)');
 
 const routes = {
   '/': renderHome,
@@ -19,20 +20,58 @@ const routes = {
   '/studio': renderStudio,
 };
 
+let deferredInstallPrompt = null;
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredInstallPrompt = e;
+  const btn = document.getElementById('pwa-install-btn');
+  if (btn) btn.hidden = false;
+});
+
+window.__athariqBindInstallButton = (btn) => {
+  if (!btn) return;
+  if (deferredInstallPrompt) btn.hidden = false;
+  btn.addEventListener('click', async () => {
+    if (!deferredInstallPrompt) return;
+    deferredInstallPrompt.prompt();
+    await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    btn.hidden = true;
+  });
+};
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(() => {});
+  });
+}
+
 function getCurrentRoute() {
   return window.location.pathname;
+}
+
+function syncNavFocusability() {
+  if (!navMenu) return;
+  const isOpen = document.body.classList.contains('nav-open');
+  const hideFromFocus = mobileMq.matches && !isOpen;
+  if ('inert' in navMenu) {
+    navMenu.inert = hideFromFocus;
+  }
+  navMenu.setAttribute('aria-hidden', String(hideFromFocus));
 }
 
 function closeNav() {
   document.body.classList.remove('nav-open');
   if (navToggle) navToggle.setAttribute('aria-expanded', 'false');
+  syncNavFocusability();
 }
 
 function renderPage() {
   const route = getCurrentRoute();
   const renderFunction = routes[route];
 
-  document.body.classList.toggle('theme-studio', route === '/studio');
+  document.body.classList.remove('theme-studio');
   closeNav();
 
   app.innerHTML = '';
@@ -66,10 +105,21 @@ if (navToggle && navMenu) {
   navToggle.addEventListener('click', () => {
     const open = document.body.classList.toggle('nav-open');
     navToggle.setAttribute('aria-expanded', String(open));
+    syncNavFocusability();
   });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && document.body.classList.contains('nav-open')) {
+      closeNav();
+      navToggle.focus();
+    }
+  });
+
+  mobileMq.addEventListener('change', syncNavFocusability);
 }
 
 document.addEventListener('click', handleNavigation);
 window.addEventListener('popstate', renderPage);
 
+syncNavFocusability();
 renderPage();

@@ -817,3 +817,183 @@ body.theme-studio .nav-logo-img {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* === P0/P1 Ecosystem Launcher, Dark Studio & Accessibility Polish === */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: rgba(243, 241, 238, 0.06);
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus-visible {
+  border-color: var(--text-primary);
+  background: rgba(243, 241, 238, 0.14);
+}
+
+.launcher-section {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem var(--spacing-md) var(--spacing-lg);
+}
+
+.launcher-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-subtitle {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.launcher-all-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.launcher-all-link:hover {
+  color: var(--text-primary);
+}
+
+.games-grid--three {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 960px) {
+  .games-grid--three {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .games-grid--three {
+    grid-template-columns: 1fr;
+  }
+}
+
+.game-progress-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #e4c37b;
+  background: rgba(212, 175, 99, 0.14);
+  border: 1px solid rgba(212, 175, 99, 0.35);
+}
+
+.game-art-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  padding: 1.5rem;
+  text-align: center;
+  background: radial-gradient(circle at 30% 20%, rgba(58, 125, 68, 0.35), rgba(20, 26, 22, 0.96));
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.game-art-placeholder__eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #a5d6ad;
+}
+
+.game-art-placeholder__title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--text-primary);
+}
+
+/* Dark /studio card matching Āthariq hub */
+.studio-page--dark {
+  display: flex;
+  justify-content: center;
+  padding: var(--spacing-lg) var(--spacing-md);
+}
+
+.studio-card {
+  width: 100%;
+  max-width: 560px;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.studio-page--dark .studio-title-img {
+  max-width: 240px;
+  height: auto;
+  filter: brightness(0) invert(1);
+}
+
+.studio-heading {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  color: var(--text-primary);
+}
+
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.35rem;
+}
+
+/* Keep 3-game launcher above the fold on desktop & honor [hidden] */
+.content-home .hero {
+  min-height: auto !important;
+  padding: 2rem var(--spacing-md) 1.5rem !important;
+}
+.content-home .hero-logo-img {
+  max-width: min(320px, 72vw);
+  margin-bottom: 0.75rem;
+}
+.btn-secondary[hidden] {
+  display: none !important;
+}
