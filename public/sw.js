@@ -1,15 +1,18 @@
-const CACHE_NAME = 'athariq-shell-v2';
+const CACHE_NAME = 'athariq-shell-v3';
 const SHELL_ASSETS = [
   '/',
-  '/manifest.webmanifest',
+  '/manifest.webmanifest?v=3',
   '/athariq-logo.webp',
   '/athariq-logo-vector.webp',
   '/nuriya-logo.webp',
   '/blackthorn-card.webp',
   '/echoes-hub-card.webp',
   '/path-card.webp',
-  '/athariq_android-chrome-192x192.png',
-  '/athariq_android-chrome-512x512.png',
+  '/athariq_apple-touch-icon.png?v=3',
+  '/athariq_android-chrome-192x192.png?v=3',
+  '/athariq_android-chrome-512x512.png?v=3',
+  '/athariq_android-chrome-192x192-maskable.png?v=3',
+  '/athariq_android-chrome-512x512-maskable.png?v=3',
 ];
 
 self.addEventListener('install', (event) => {
